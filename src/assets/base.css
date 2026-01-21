@@ -1,0 +1,34 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap");
+
+:root {
+  --mkt-ink: #0f172a;
+  --mkt-ink-soft: #1f2937;
+  --mkt-muted: #6b7280;
+  --mkt-border: #e2e8f0;
+  --mkt-bg: #f8f4ee;
+  --mkt-bg-soft: #fffaf3;
+  --mkt-accent: #0ea5a4;
+  --mkt-accent-dark: #0f766e;
+  --mkt-sun: #f59e0b;
+  --mkt-card: #ffffff;
+  --mkt-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--mkt-ink);
+  background: radial-gradient(circle at top, #fff7ed 0%, #f8f4ee 45%, #f1efe8 100%);
+  line-height: 1.6;
+  font-family: "Manrope", "Segoe UI", sans-serif;
+  font-size: 15px;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
