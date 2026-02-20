@@ -54,3 +54,16 @@ npm run typecheck
 ```sh
 npm run build
 ```
+
+## Vercel Routing
+
+This app uses Vue Router with `createWebHistory()`, so direct refreshes on routes like
+`/dashboard` or `/library` need an SPA fallback.
+
+`vercel.json` is included to rewrite non-file, non-`/api` paths to `index.html`.
+
+If deploying on Vercel:
+
+1. Set the project Root Directory to `maktaba`.
+2. Keep build command as `npm run build`.
+3. Keep output directory as `dist`.
